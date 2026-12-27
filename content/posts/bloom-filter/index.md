@@ -224,7 +224,7 @@ That's **9.6 bits per URL**, or **12 MB** for the whole filter. The optimal \\(k
 
 The trade-off is clear here. For the same **10 million URLs**, going from **12 MB to 24 MB** brings the estimated false-positive rate from **1% to 0.01%**.
 
-![Estimated false-positive rates for 10 million URLs on a logarithmic scale. At 40 MB, sorted 32-bit hashes give 0.23%. At 80 MB, the Bloom filter gives 4.4 × 10⁻¹²% and sorted 64-bit hashes give 5.4 × 10⁻¹¹%. The memory axis breaks after 100 MB to show a HashSet of URL strings at 1+ GB with zero false positives.](memory-vs-false-positives.png)
+![Estimated false-positive rates for 10 million URLs on a logarithmic scale. At 40 MB, sorted 32-bit hashes give 0.23%. At 80 MB, the Bloom filter gives 4.4 × 10⁻¹²% and sorted 64-bit hashes give 5.4 × 10⁻¹¹%. The memory axis breaks after 100 MB to show a HashSet of URL strings at 1+ GB with zero false positives.](memory-vs-false-positives-dark.png)
 
 {{< accordion >}}
 {{< accordionItem title="Side note: Do modern browsers still use Bloom filters?" >}}
