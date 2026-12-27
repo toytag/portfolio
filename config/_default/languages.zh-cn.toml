@@ -1,11 +1,11 @@
 disabled = false
 locale = "zh-cn"
-label = "中文"
+label = "简体中文"
 weight = 2
 title = "@toytag.net"
 
 [params]
-  displayName = "中文"
+  displayName = "简体中文"
   isoCode = "zh-cn"
   rtl = false
   dateFormat = "2006-01-02"
@@ -17,7 +17,7 @@ title = "@toytag.net"
 [params.author]
   name = "汤振中"
   image = "img/me.jpg"
-  headline = "Arista Networks 程序猿 🐒 <br> UPenn CIS 校友"
+  headline = '<a href="https://www.arista.com" target="_blank" rel="noopener noreferrer" class="headline-link"><img src="/img/arista-wordmark.svg" alt="Arista" class="headline-wordmark nozoom"></a> 程序猿 🐒 <br> <a href="https://www.upenn.edu" target="_blank" rel="noopener noreferrer" class="headline-link"><img src="/img/upenn-shield.svg" alt="UPenn" class="headline-badge nozoom">UPenn CIS</a> + <a href="https://www.shanghaitech.edu.cn/" target="_blank" rel="noopener noreferrer" class="headline-link"><img src="/img/shanghaitech-crest.svg" alt="上海科技大学" class="headline-badge nozoom">上海科技大学</a> 校友'
   bio = "码农自学成才"
   links = [
     { linkedin = "https://www.linkedin.com/in/zhenzhong-tang-82334a210" },

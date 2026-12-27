@@ -17,8 +17,8 @@ title = "@toytag.net"
 [params.author]
   name = "Zhenzhong Tang"
   image = "img/me.jpg"
-  headline = "Software Engineer 🧑‍💻 @ Arista <br> CIS Alumni @ UPenn"
-  bio = "Code, Debug, Rewrite, Repeat"
+  headline = 'Software Engineer 🧑‍💻 @ <a href="https://www.arista.com" target="_blank" rel="noopener noreferrer" class="headline-link"><img src="/img/arista-wordmark.svg" alt="Arista" class="headline-wordmark nozoom"></a> <br> <a href="https://www.upenn.edu" target="_blank" rel="noopener noreferrer" class="headline-link"><img src="/img/upenn-shield.svg" alt="UPenn" class="headline-badge nozoom">UPenn CIS</a> &amp; <a href="https://www.shanghaitech.edu.cn/eng/" target="_blank" rel="noopener noreferrer" class="headline-link"><img src="/img/shanghaitech-crest.svg" alt="ShanghaiTech" class="headline-badge nozoom">ShanghaiTech</a> Alumni'
+  bio = "Reviewing code I didn't write."
   links = [
     { linkedin = "https://www.linkedin.com/in/zhenzhong-tang-82334a210" },
     { instagram = "https://instagram.com/toytag12" },

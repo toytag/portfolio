@@ -30,10 +30,52 @@ article img+h1:has(+ h2):lang(zh-cn) {
   line-height: 5rem;
 }
 
+/* Mobile dropdown menu frosted glass */
+#mobile-menu-dialog.mobile-menu-style-dropdown {
+  max-width: calc(100vw - 3rem);
+  background-color: rgba(11, 12, 15, 0.72);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+/* Inline school emblems & wordmarks in homepage headline */
+article img+h1+h2 {
+  font-size: clamp(0.95rem, 4.05vw, 1.25rem);
+  line-height: 1.85;
+}
+
+.headline-badge,
+.headline-wordmark {
+  display: inline-block;
+  width: auto;
+  filter:
+    drop-shadow(1px 0 0 rgba(255, 255, 255, 0.92)) drop-shadow(-1px 0 0 rgba(255, 255, 255, 0.92)) drop-shadow(0 1px 0 rgba(255, 255, 255, 0.92)) drop-shadow(0 -1px 0 rgba(255, 255, 255, 0.92));
+}
+
+.headline-badge {
+  height: 1.15em;
+  vertical-align: -0.18em;
+  margin: 0 0.28em 0 0.28em !important;
+}
+
+.headline-wordmark {
+  height: 0.78em;
+  vertical-align: -0.04em;
+  margin: 0 0.15em !important;
+}
+
+.headline-link {
+  color: inherit !important;
+  text-decoration: none !important;
+  transition: opacity 0.15s ease;
+}
+
+.headline-link:hover {
+  opacity: 0.75;
+}
+
 /* Gallery */
 .img-border {
-  border-style: solid;
-  border-width: 6px;
+  border: 6px solid #fff;
   border-radius: 0;
-  border-color: #fff;
 }
