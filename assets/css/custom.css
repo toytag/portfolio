@@ -7,18 +7,24 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Top left website title font */
-.main-menu > a {
+/* Top left website title font & logo size */
+.main-menu>a {
   font-family: 'JetBrains Mono', ui-monospace, monospace;
 }
 
+.main-menu img.logo {
+  max-height: 2rem;
+  max-width: 2rem;
+}
+
 /* Homepage name font */
-article img + h1:has(+ h2):lang(en) {
+article img+h1:has(+ h2):lang(en) {
   font-family: 'Dancing Script', system-ui, sans-serif;
   font-size: 3rem;
   line-height: 4rem;
 }
-article img + h1:has(+ h2):lang(zh-cn) {
+
+article img+h1:has(+ h2):lang(zh-cn) {
   font-family: serif;
   font-size: 4rem;
   line-height: 5rem;
