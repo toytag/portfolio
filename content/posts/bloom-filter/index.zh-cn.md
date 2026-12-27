@@ -1,11 +1,10 @@
 ---
 title: "Bloom Filter：用概率换空间"
-date: 2026-06-18T00:00:00-04:00
+date: 2026-12-27T18:23:56-05:00
 categories: ["notes"]
 tags:
   - "algorithms"
   - "probabilistic data structures"
-  - "distributed systems"
 ---
 
 {{< katex >}}
